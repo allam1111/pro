@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREATIVE ARCHIVE // Premium Web Showcase</title>
+  <meta name="description" content="A curated directory of forty-four premium boutique storefronts, client custom platforms, and cloud-deployed applications. Handcrafted editorial layout.">
+  
+  <!-- Premium Fonts: Playfair Display for headers, Outfit for body, Share Tech Mono for metadata -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- GSAP Animation Core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Warm Editorial Light Leaks (No cyber-neon, warm gold atmosphere) -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner container">
+      <a href="#" class="logo">
+        <span>CREATIVE_ARCHIVE</span>
+      </a>
+      <div class="system-status">
+        <span class="status-text">SYSTEMS OPERATIONAL</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    
+    <!-- Hero Gallery Header -->
+    <section class="hero">
+      <div class="badge-wrapper">
+        <span class="hero-badge">CURATED DIGITAL SHOWCASE // STACK V2.8</span>
+      </div>
+      <h1 class="hero-title">
+        Crafting Interactive <br>
+        <span class="italic-gold">Digital Masterpieces</span>
+      </h1>
+      <p class="hero-desc">
+        Explore a curated catalog of high-performance fashion storefronts, tailored client catalogs, and cloud-deployed web applications. Sorted by visual quality and execution.
+      </p>
+
+      <!-- Stats Bar -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <div class="stat-header">
+            <span class="stat-number" id="stat-total">43</span>
+          </div>
+          <div class="stat-label">Total Assets</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-header">
+            <span class="stat-number" id="stat-apps">09</span>
+          </div>
+          <div class="stat-label">Cloud Portals</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-header">
+            <span class="stat-number" id="stat-shops">20</span>
+          </div>
+          <div class="stat-label">Boutique Stores</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-header">
+            <span class="stat-number" id="stat-clients">14</span>
+          </div>
+          <div class="stat-label">Client Catalogs</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Grid Controls -->
+    <section class="controls-section">
+      <!-- Search Input -->
+      <div class="search-wrapper">
+        <i class="fa-solid fa-magnifying-glass search-field-icon"></i>
+        <input type="text" id="search-input" placeholder="Search files by title, styling tags, or index number...">
+        <button id="clear-search" class="clear-search-btn" aria-label="Clear Search"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <!-- Categories Navigation -->
+      <div class="filter-wrapper">
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-tab active" data-filter="all" role="tab">
+            <span>All Channels</span>
+            <span class="tab-badge" id="count-all">43</span>
+          </button>
+          <button class="filter-tab" data-filter="webapp" role="tab">
+            <span>Cloud Portals</span>
+            <span class="tab-badge" id="count-apps">09</span>
+          </button>
+          <button class="filter-tab" data-filter="storefront" role="tab">
+            <span>Boutique Stores</span>
+            <span class="tab-badge" id="count-shops">20</span>
+          </button>
+          <button class="filter-tab" data-filter="client" role="tab">
+            <span>Client Catalogs</span>
+            <span class="tab-badge" id="count-clients">14</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase Dynamic Masonry Grid -->
+    <section class="showcase-section">
+      <div class="empty-state" id="empty-state" style="display: none;">
+        <i class="fa-solid fa-circle-exclamation empty-icon"></i>
+        <h3>QUERY_RETURNS_NULL</h3>
+        <p>No matches detected for the current parameters. Refine inputs.</p>
+      </div>
+      <div class="asymmetric-grid" id="portfolio-grid">
+        <!-- JS renders dynamically -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner container">
+      <div class="footer-left">
+        &copy; <span id="current-year">2026</span> <span class="accent-text">CREATIVE_ARCHIVE</span> // PORTFOLIO STACK
+      </div>
+      <div class="footer-right">
+        HANDCRAFTED INTERACTIVE GALLERY &bull; SECURED STATIC DEPLOYMENT
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
